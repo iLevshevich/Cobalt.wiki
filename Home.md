@@ -29,7 +29,7 @@ _Folder structure_:
 
 **Register event log:**
 
-Run _Windows PowerShell Integrated Scripting Environment ISE_ as an administrator and register event log: 
+Run _Windows PowerShell Integrated Scripting Environment_ as an administrator and register event log: 
 > **[System.Diagnostics.EventLog]::CreateEventSource("Cobalt.Service", "Application")**
 
 **Register service:**
@@ -37,6 +37,26 @@ Run _Windows PowerShell Integrated Scripting Environment ISE_ as an administrato
 Run _command line interpreter_ as an administrator and register service:
 > **sc create Cobalt.Service binpath= "%bin_path%\Cobalt.Service.exe -O %settings_path%\settings.conf"**
 
-> _bin_path_ - **C:\Program Files (x86)\Cobalt**. 
+> _bin_path_ - **C:\Program Files (x86)\Cobalt** 
 
-> _settings_path_ - **C:\Program Files (x86)\Cobalt\Settings**.
+> _settings_path_ - **C:\Program Files (x86)\Cobalt**_\Settings_
+
+**Configure service:**
+
+_settings.conf_: 
+* [_dll_]
+  * _amqp-path_=**C:\Program Files (x86)\Cobalt**\Cobalt.AMQP.dll
+  * _tcp-path_=**C:\Program Files (x86)\Cobalt**\Cobalt.TCP.dll
+  * _manager-path_=**C:\Program Files (x86)\Cobalt**\Cobalt.Manager.dll
+* [_log_]
+  * _file-path_=**C:\Program Files (x86)\Cobalt**_\Logs_\Cobalt.Manager.%d-%m-%Y_%N.log
+* [_dispatchers_]
+  * _file-path_=**C:\Program Files (x86)\Cobalt**_\Settings_\dispatchers.conf
+* [_security_]
+  * _white-list_=0696E0B5-BF92-4FDC-94E0-C534EF0A2F23
+
+
+
+
+
+
