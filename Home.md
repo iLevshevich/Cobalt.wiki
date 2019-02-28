@@ -41,10 +41,10 @@ Run _command line interpreter_ as an administrator and register service:
 
 > sc create Cobalt.Service binpath= "%bin_path%\Cobalt.Service.exe -O %settings_path%\settings.conf"
 
-Parameter|	Value
+Parameter |	Value
 ------------|------------
-bin_path | C:\Program Files (x86)\Cobalt 
-settings_path | C:\Program Files (x86)\Cobalt\Settings
+bin_path |	C:\Program Files (x86)\Cobalt 
+settings_path |	C:\Program Files (x86)\Cobalt\Settings
 
 **Configure service:**
 
@@ -60,8 +60,18 @@ _settings.conf_:
 * [_security_]
   * _white-list_=0696E0B5-BF92-4FDC-94E0-C534EF0A2F23
 
-
-
+Parameter |	Description |	Default value
+------------|------------|--------------
+dll.amqp-path |	|	- 
+dll.tcp-path |	|	-
+dll.manager-path |	|	- 
+log.file-path |	|	-
+log.max-files |	|	10 
+log.rotation-size |	|	10 * 1024 * 1024
+log.min-free-space |	|	100 * 1024 * 1024
+dispatchers.file-path |	|	-
+management.server-port |	|	15000
+security.white-list |	|	-
 
 
 
