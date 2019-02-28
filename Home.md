@@ -30,16 +30,21 @@ _Folder structure_:
 **Register event log:**
 
 Run _Windows PowerShell Integrated Scripting Environment_ as an administrator and register event log: 
-> **[System.Diagnostics.EventLog]::CreateEventSource("Cobalt.Service", "Application")**
+
+> [System.Diagnostics.EventLog]::CreateEventSource("Cobalt.Service", "Application")
+
 
 **Register service:**
 
 Run _command line interpreter_ as an administrator and register service:
-> **sc create Cobalt.Service binpath= "%bin_path%\Cobalt.Service.exe -O %settings_path%\settings.conf"**
 
-> _bin_path_ - **C:\Program Files (x86)\Cobalt** 
 
-> _settings_path_ - **C:\Program Files (x86)\Cobalt**_\Settings_
+> sc create Cobalt.Service binpath= "%bin_path%\Cobalt.Service.exe -O %settings_path%\settings.conf"
+
+Parameter|	Value
+------------|------------
+bin_path | C:\Program Files (x86)\Cobalt 
+settings_path | C:\Program Files (x86)\Cobalt\Settings
 
 **Configure service:**
 
