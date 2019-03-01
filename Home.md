@@ -247,7 +247,11 @@ For example:
   }
 }
 ```
+**Run service**:
 
+Run _command line interpreter_ as an administrator and run service:
+
+> net start Cobalt.Service
 
 
 
