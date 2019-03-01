@@ -274,10 +274,18 @@ cobalt.client.host |	Cobalt.Service host|	localhost
 cobalt.client.port |	Cobalt.Service port|	15000
 cobalt.client.id |	Client GUID|	- 
 
-
-
 _cobalt.security.xml_:
 
-
+* Set username and password
+* Set grants to operations
 
 **Run UI server**:
+
+Run _command line interpreter_ as an administrator and run UI server:
+
+> java -Xms1024m -Xmx1024m -XX:+UseG1GC -server -Dcobalt.security.location=%properties_path%\cobalt.security.xml -Dcobalt.properties.location=file:%properties_path%\cobalt.properties -jar %bin_path %\Cobalt.UI-0.0.1.jar
+
+Parameter |	Value
+------------|------------
+bin_path |	**C:\Program Files (x86)\Cobalt**\UI
+properties_path |	**C:\Program Files (x86)\Cobalt**\UI\Properties
