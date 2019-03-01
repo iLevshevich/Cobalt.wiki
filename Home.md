@@ -16,16 +16,17 @@ From the zip file, extract the folder named Cobalt into **C:\Program Files (x86)
 
 _Folder structure_:
 * _Cobalt_:
-  * _Logs_: 
-  * _Settings_:
-    * settings.conf   
-    * dispatchers.conf
-  * Cobalt.AMQP.dll
-  * Cobalt.Manager.dll
-  * Cobalt.Service.exe
-  * Cobalt.TCP.dll
-  * PocoFoundation.dll
-  * PocoNet.dll
+  * _Service_:
+    * _Logs_: 
+    * _Settings_:
+      * settings.conf   
+      * dispatchers.conf
+    * Cobalt.AMQP.dll
+    * Cobalt.Manager.dll
+    * Cobalt.Service.exe
+    * Cobalt.TCP.dll
+    * PocoFoundation.dll
+    * PocoNet.dll
 
 **Register event log:**
 
@@ -33,45 +34,43 @@ Run _Windows PowerShell Integrated Scripting Environment_ as an administrator an
 
 > [System.Diagnostics.EventLog]::CreateEventSource("Cobalt.Service", "Application")
 
-
 **Register service:**
 
 Run _command line interpreter_ as an administrator and register service:
-
 
 > sc create Cobalt.Service binpath= "%bin_path%\Cobalt.Service.exe -O %settings_path%\settings.conf"
 
 Parameter |	Value
 ------------|------------
-bin_path |	C:\Program Files (x86)\Cobalt 
-settings_path |	C:\Program Files (x86)\Cobalt\Settings
+bin_path |	**C:\Program Files (x86)\Cobalt**\Service 
+settings_path |	**C:\Program Files (x86)\Cobalt**\Service\Settings
 
 **Configure service:**
 
 _settings.conf_: 
 * [_dll_]
-  * _amqp-path_=**C:\Program Files (x86)\Cobalt**\Cobalt.AMQP.dll
-  * _tcp-path_=**C:\Program Files (x86)\Cobalt**\Cobalt.TCP.dll
-  * _manager-path_=**C:\Program Files (x86)\Cobalt**\Cobalt.Manager.dll
+  * _amqp-path_=**C:\Program Files (x86)\Cobalt**\Service\Cobalt.AMQP.dll
+  * _tcp-path_=**C:\Program Files (x86)\Cobalt**\Service\Cobalt.TCP.dll
+  * _manager-path_=**C:\Program Files (x86)\Cobalt**\Service\Cobalt.Manager.dll
 * [_log_]
-  * _file-path_=**C:\Program Files (x86)\Cobalt**_\Logs_\Cobalt.Manager.%d-%m-%Y_%N.log
+  * _file-path_=**C:\Program Files (x86)\Cobalt**\Service\Logs\Cobalt.Manager.%d-%m-%Y_%N.log
 * [_dispatchers_]
-  * _file-path_=**C:\Program Files (x86)\Cobalt**_\Settings_\dispatchers.conf
+  * _file-path_=**C:\Program Files (x86)\Cobalt**\Service\Settings\dispatchers.conf
 * [_security_]
   * _white-list_=0696E0B5-BF92-4FDC-94E0-C534EF0A2F23
 
 Parameter |	Description |	Default value
 ------------|------------|--------------
-dll.amqp-path |	|	- 
-dll.tcp-path |	|	-
-dll.manager-path |	|	- 
-log.file-path |	|	-
-log.max-files |	|	10 
-log.rotation-size |	|	10 * 1024 * 1024
-log.min-free-space |	|	100 * 1024 * 1024
-dispatchers.file-path |	|	-
-management.server-port |	|	15000
-security.white-list |	|	-
+dll.amqp-path |	Path to Cobalt.AMQP.dll|	- 
+dll.tcp-path |	Path to Cobalt.TCP.dll|	-
+dll.manager-path |	Path to Cobalt.Manager.dll|	- 
+log.file-path |	Path to log file|	-
+log.max-files |	Maximum log files in the folder|	10 
+log.rotation-size |	Log file rotation size|	10 * 1024 * 1024
+log.min-free-space |	Minimum free space in the folder|	100 * 1024 * 1024
+dispatchers.file-path |	Path to dispatchers.conf|	-
+management.server-port |	Management server port|	15000
+security.white-list |	list of clients GUIDs|	-
 
 
 
