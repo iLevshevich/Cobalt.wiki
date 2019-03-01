@@ -8,7 +8,7 @@ This guide describes how Cobalt can be installed and configured manually on Wind
 
 Description |	Download
 ------------|------------
-Binary build for Windows systems (from [GitHub](https://github.com/iLevshevich/Cobalt/releases)) |	[cobalt-windows-x86-1.0.0.1.zip](https://github.com/iLevshevich/Cobalt/releases)
+Binary build for Windows systems (from [GitHub](https://github.com/iLevshevich/Cobalt/releases)) |	[cobalt-windows-x86-1.0.0.1.zip](https://github.com/iLevshevich/Cobalt/releases/download/v1.0.0.1/cobalt-windows-x86-1.0.0.1.zip)
 
 **Install Service:**
 
