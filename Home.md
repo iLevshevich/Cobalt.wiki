@@ -296,4 +296,4 @@ properties_path |	**C:\Program Files (x86)\Cobalt**\UI\Properties
 * Mozilla Firefox
 * Google Chrome
 
-> Link: http://localhost (Ip/domain name UI server):80 (port UI server)
+> **Link**: http://localhost (Ip/domain name UI server):80 (port UI server)
