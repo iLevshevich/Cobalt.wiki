@@ -289,3 +289,11 @@ Parameter |	Value
 ------------|------------
 bin_path |	**C:\Program Files (x86)\Cobalt**\UI
 properties_path |	**C:\Program Files (x86)\Cobalt**\UI\Properties
+
+**Open browsers**:
+
+* Microsoft Edge (>= IE10)
+* Mozilla Firefox
+* Google Chrome
+
+> Link: http://localhost (Ip/domain name UI server):80 (port UI server)
