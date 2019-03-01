@@ -72,5 +72,36 @@ dispatchers.file-path |	Path to dispatchers.conf|	-
 management.server-port |	Management server port|	15000
 security.white-list |	list of clients GUIDs|	-
 
+_dispatchers.conf_:
+* Minimal config:
+`{
+    "dispatchers": []
+}`
+
+_Dispatchers_:
+
+Parameter |	Description 
+------------|------------
+id |	Dispatcher GUID
+description|	Dispatcher description 
+type|	Dispatcher type
+
+* _TcpToTcp_:
+
+Parameter |	SubParameter|	Description 
+------------|------------|-------------
+input|	host|	Description
+input|	port|	Description
+output|	host|	Description
+output|	port|	Description
+
+* _TcpToAmqp_:
+* _AmqpToAmqp_:
+* _AmqpToTcp_:
+
+
+
+
+
 
 
