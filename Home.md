@@ -27,6 +27,11 @@ _Folder structure_:
     * Cobalt.TCP.dll
     * PocoFoundation.dll
     * PocoNet.dll
+  * _UI_:
+    * Properties:
+      * cobalt.properties
+      * cobalt.security.xml
+    * Cobalt.UI-0.0.1.jar
 
 **Register event log:**
 
@@ -254,4 +259,25 @@ Run _command line interpreter_ as an administrator and run service:
 > net start Cobalt.Service
 
 
+**Install UI:**
 
+[**Install Java 1.8**](https://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html)
+
+**Configure UI server:**
+
+_cobalt.properties_:
+
+Parameter |	Description |	Default value
+------------|------------|--------------
+cobalt.server.port |	UI Server port|	80 
+cobalt.client.host |	Cobalt.Service host|	localhost 
+cobalt.client.port |	Cobalt.Service port|	15000
+cobalt.client.id |	Client GUID|	- 
+
+
+
+_cobalt.security.xml_:
+
+
+
+**Run UI server**:
